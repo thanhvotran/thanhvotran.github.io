@@ -39,7 +39,7 @@
 
 ## Education
 
-- **Ph.D., Computer Science (Artificial Intelligence)**, University of Queensland with Queensland TMR | 2024 | Australian Government RTP Scholarship
+- **Ph.D. in Multimodal Deep Learning**, University of Queensland with Queensland TMR | 2024 | Australian Government RTP Scholarship
 - **Bachelor of Engineering (Honours), Software Engineering**, University of Queensland | 2020
 
 ## Certifications
