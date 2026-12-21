@@ -163,3 +163,14 @@ for (let i = 0; i < navigationLinks.length; i++) {
 
   });
 }
+
+
+// in-page buttons that switch to another tab (e.g. About page calls to action)
+document.addEventListener("click", function (event) {
+  const trigger = event.target.closest("[data-goto]");
+  if (!trigger) return;
+  const target = trigger.dataset.goto;
+  for (const link of navigationLinks) {
+    if (link.innerHTML.toLowerCase() === target) { link.click(); break; }
+  }
+});
