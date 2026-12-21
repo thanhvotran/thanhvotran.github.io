@@ -4,6 +4,8 @@ on:
   push:
     branches: ["master"]
   workflow_dispatch:
+  schedule:
+    - cron: "17 19 * * 0"   # weekly, Monday 5:17am Brisbane, to refresh the citation map
 
 permissions:
   contents: read
@@ -23,6 +25,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Refresh citation map from OpenAlex
+        run: python3 scripts/citation_map.py
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
