@@ -39,8 +39,8 @@
 
 ## Education
 
-- **Ph.D. in Multimodal Deep Learning**, University of Queensland with Queensland TMR | 2024 | Australian Government RTP Scholarship
-- **Bachelor of Engineering (Honours), Software Engineering**, University of Queensland | 2020
+- **Ph.D. in Multimodal Deep Learning**, University of Queensland with Queensland TMR | Completed 2024 | Australian Government RTP Scholarship
+- **Bachelor of Engineering (Honours), Software Engineering**, University of Queensland | Completed 2020
 
 ## Certifications
 
@@ -51,4 +51,4 @@
 ## Teaching and Recognition
 
 - Teaching Assistant and Machine Learning Instructor, UQ; deep learning mentor, Queensland AI Hub and AWS.
-- People's Choice Award for Research Presentation, UQ School of Civil Engineering (2023); peer reviewer, IEEE Open Journal of Intelligent Transportation Systems (2025).
+- People's Choice Award for Research Presentation, UQ School of Civil Engineering Annual Research Conference (2023); peer reviewer, IEEE Open Journal of Intelligent Transportation Systems (2025).
