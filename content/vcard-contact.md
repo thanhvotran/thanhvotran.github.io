@@ -1,4 +1,4 @@
-<p class="vcard-lead">Open to senior data science and AI lead roles across Machine Learning, Agentic AI, LLM/RAG, computer vision and decision analytics.</p>
+<p class="vcard-lead">Open to Principal AI and Data Scientist roles across Machine Learning, Agentic AI, LLM/RAG, computer vision and decision analytics.</p>
 
 <div class="vcard-cta vcard-cta--top">
 <p class="vcard-cta-text">Email is the fastest way to reach me.</p>
