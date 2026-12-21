@@ -5,6 +5,10 @@
 <span class="vcard-tag">6 conference papers</span>
 </div>
 
+## Where my work is cited
+
+<div class="vcard-map" data-citation-map data-src="./content/citation-map.json"><p>Loading map...</p></div>
+
 ## Journal articles
 
 <div class="vcard-card vcard-card--accent" id="m2nn">

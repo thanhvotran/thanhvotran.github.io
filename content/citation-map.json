@@ -1,0 +1,41 @@
+{
+ "updated": "2026-12-21",
+ "source": "OpenAlex",
+ "works": [
+  "MSGNN (Transportation Research Part C, 2023)",
+  "M2NN (Transportation Research Part C, 2026)"
+ ],
+ "citing_papers": 57,
+ "countries": {
+  "CN": 31,
+  "US": 15,
+  "IN": 5,
+  "AU": 5,
+  "HK": 4,
+  "MA": 3,
+  "SE": 3,
+  "BR": 3,
+  "FR": 2,
+  "IR": 2,
+  "GB": 2,
+  "DE": 2,
+  "IT": 1,
+  "QA": 1,
+  "JP": 1,
+  "TR": 1,
+  "KR": 1,
+  "CA": 1,
+  "RU": 1,
+  "ES": 1,
+  "AR": 1,
+  "SA": 1,
+  "PL": 1,
+  "CH": 1,
+  "MY": 1
+ },
+ "years": {
+  "2024": 8,
+  "2025": 17,
+  "2026": 32
+ }
+}
