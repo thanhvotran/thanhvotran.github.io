@@ -8,10 +8,11 @@
 </div>
 
 <div class="vcard-stats" role="list" aria-label="Key facts">
-<div class="vcard-stat" role="listitem"><span class="vcard-stat-value">5+ yrs</span><span class="vcard-stat-label">Higher education, government and product AI</span></div>
 <div class="vcard-stat" role="listitem"><span class="vcard-stat-value">Ph.D.</span><span class="vcard-stat-label">Multimodal deep learning, completed 2024</span></div>
-<div class="vcard-stat" role="listitem"><span class="vcard-stat-value">2</span><span class="vcard-stat-label">First-author Q1 journal papers</span></div>
-<div class="vcard-stat" role="listitem"><span class="vcard-stat-value">6</span><span class="vcard-stat-label">Conference papers</span></div>
+<div class="vcard-stat" role="listitem"><span class="vcard-stat-value">5+ yrs</span><span class="vcard-stat-label">Data and AI experience</span></div>
+<div class="vcard-stat" role="listitem"><span class="vcard-stat-value">3 sectors</span><span class="vcard-stat-label">Higher education, government and private industry</span></div>
+<div class="vcard-stat" role="listitem"><span class="vcard-stat-value">Cross-team</span><span class="vcard-stat-label">Works across departments and disciplines</span></div>
+</div>
 </div>
 
 <p><strong>Thanh (Tom) Tran, Ph.D.</strong>: Senior Principal Data Analytics at the University of Queensland, advising faculty executives on student success and performance.</p>
