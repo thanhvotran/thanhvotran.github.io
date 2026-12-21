@@ -97,3 +97,108 @@
     grid-template-columns: 1fr 1fr;
   }
 }
+
+/* About page refinements */
+.vcard-lead {
+  color: var(--white-2) !important;
+  font-size: var(--fs-4) !important;
+  font-weight: var(--fw-500) !important;
+  line-height: 1.5 !important;
+  margin-bottom: 12px;
+}
+
+.markdown-body > p { margin-bottom: 10px; }
+
+.vcard-card--accent {
+  background: var(--eerie-black-1);
+  border: 1px solid var(--jet);
+  border-top: 2px solid var(--vegas-gold);
+  height: 100%;
+  margin-bottom: 0;
+}
+
+.vcard-card--accent::before { display: none; }
+
+.vcard-card--accent h3 { margin-top: 0; }
+
+.vcard-grid { margin: 18px 0 8px; align-items: stretch; }
+
+.vcard-stack { display: grid; gap: 12px; margin-top: 6px; }
+
+.vcard-stack-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.vcard-stack-label {
+  color: var(--light-gray-70);
+  font-size: var(--fs-8);
+  font-weight: var(--fw-500);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  width: 100%;
+}
+
+.vcard-stack .vcard-tag { color: var(--light-gray); }
+
+.vcard-cta {
+  margin-top: 28px;
+  padding: 18px;
+  border: 1px solid var(--jet);
+  border-radius: 14px;
+  background: var(--eerie-black-1);
+}
+
+.vcard-cta-text {
+  color: var(--white-2) !important;
+  font-weight: var(--fw-400) !important;
+  margin-bottom: 12px;
+}
+
+.vcard-cta-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.vcard-btn {
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 12px;
+  border: 1px solid var(--jet);
+  background: var(--onyx);
+  color: var(--white-2);
+  font-family: var(--ff-poppins);
+  font-size: var(--fs-6);
+  font-weight: var(--fw-500);
+  cursor: pointer;
+  transition: var(--transition-1);
+}
+
+.vcard-btn:hover,
+.vcard-btn:focus-visible { border-color: var(--vegas-gold); color: var(--orange-yellow-crayola); }
+
+.vcard-btn--primary {
+  background: var(--orange-yellow-crayola);
+  border-color: var(--orange-yellow-crayola);
+  color: var(--smoky-black);
+}
+
+.vcard-btn--primary:hover,
+.vcard-btn--primary:focus-visible { background: var(--vegas-gold); color: var(--smoky-black); }
+
+@media (min-width: 768px) {
+  .vcard-stack-label { width: 170px; flex-shrink: 0; }
+}
+
+/* Sidebar: full email and a readable title badge */
+.info-content .title {
+  font-size: 12px;
+  font-weight: var(--fw-400);
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.contact-info .contact-link {
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+}

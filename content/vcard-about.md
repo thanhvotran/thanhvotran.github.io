@@ -1,15 +1,22 @@
-# Thanh (Tom) Tran, Ph.D.
+<p class="vcard-lead">I build ML and LLM systems that move from prototype to production, with validation and human review built in.</p>
 
-<p class="vcard-meta">Applied ML | LLM/RAG | Computer Vision | Decision Analytics</p>
+<div class="vcard-tags" aria-label="Focus areas">
+<span class="vcard-tag">Applied ML</span>
+<span class="vcard-tag">LLM/RAG</span>
+<span class="vcard-tag">Computer Vision</span>
+<span class="vcard-tag">Decision Analytics</span>
+</div>
 
-Data scientist and AI lead with 5+ years across higher education, government and product AI. Ph.D. in Computer Science (AI) on multimodal deep learning, completed with Queensland's Department of Transport and Main Roads. I build predictive models, LLM/RAG assistants and analytics architecture that move from prototype to use, with validation and human review built in. Currently Senior Principal Data Analytics at the University of Queensland, advising faculty executives on student success and performance.
+<p><strong>Thanh (Tom) Tran, Ph.D.</strong>: Senior Principal Data Analytics at the University of Queensland, advising faculty executives on student success and performance. 5+ years across higher education, government and product AI.</p>
+
+<p>Ph.D. in Computer Science (AI) on multimodal deep learning, completed with Queensland's Department of Transport and Main Roads.</p>
 
 <div class="vcard-grid">
-<div class="vcard-card">
+<div class="vcard-card vcard-card--accent">
 <h3>Current Focus</h3>
 <p>Student-success and completion-risk models, faculty-wide analytics architecture, and executive decision support at UQ.</p>
 </div>
-<div class="vcard-card">
+<div class="vcard-card vcard-card--accent">
 <h3>Recent Work</h3>
 <p>A retrieval-augmented AI assistant that reduced processing time and manual effort for transport-insight requests, plus AI-assisted document extraction with human review.</p>
 </div>
@@ -24,4 +31,18 @@ Data scientist and AI lead with 5+ years across higher education, government and
 
 ## Technical Foundation
 
-Python, PyTorch, scikit-learn, Transformers, LLMs/RAG, LangChain, LangGraph, computer vision, graph neural networks, NLP, SQL, AWS (SageMaker, S3, Athena, EC2), Databricks, FastAPI, Docker, GitHub Actions, Power BI, Streamlit.
+<div class="vcard-stack">
+<div class="vcard-stack-row"><span class="vcard-stack-label">ML and deep learning</span><span class="vcard-tag">Python</span><span class="vcard-tag">PyTorch</span><span class="vcard-tag">scikit-learn</span><span class="vcard-tag">Transformers</span><span class="vcard-tag">Computer vision</span><span class="vcard-tag">Graph neural networks</span><span class="vcard-tag">NLP</span></div>
+<div class="vcard-stack-row"><span class="vcard-stack-label">Generative AI</span><span class="vcard-tag">LLMs/RAG</span><span class="vcard-tag">LangChain</span><span class="vcard-tag">LangGraph</span></div>
+<div class="vcard-stack-row"><span class="vcard-stack-label">Data and cloud</span><span class="vcard-tag">SQL</span><span class="vcard-tag">AWS SageMaker</span><span class="vcard-tag">S3</span><span class="vcard-tag">Athena</span><span class="vcard-tag">EC2</span><span class="vcard-tag">Databricks</span></div>
+<div class="vcard-stack-row"><span class="vcard-stack-label">Delivery and BI</span><span class="vcard-tag">FastAPI</span><span class="vcard-tag">Docker</span><span class="vcard-tag">GitHub Actions</span><span class="vcard-tag">Power BI</span><span class="vcard-tag">Streamlit</span></div>
+</div>
+
+<div class="vcard-cta">
+<p class="vcard-cta-text">Working on an ML, GenAI or analytics problem? Let's talk.</p>
+<div class="vcard-cta-actions">
+<button type="button" class="vcard-btn vcard-btn--primary" data-goto="contact">Contact me</button>
+<button type="button" class="vcard-btn" data-goto="portfolio">View portfolio</button>
+<button type="button" class="vcard-btn" data-goto="resume">See resume</button>
+</div>
+</div>
