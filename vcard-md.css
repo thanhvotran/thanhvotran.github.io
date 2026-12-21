@@ -425,3 +425,13 @@ a.vcard-btn--primary { color: var(--smoky-black); }
 }
 
 .vcard-flow-step--agent { border-style: dashed; border-color: var(--vegas-gold); }
+
+@media (min-width: 768px) {
+  .vcard-stats--3 { grid-template-columns: repeat(3, 1fr); }
+}
+
+.vcard-stats--3 .vcard-stat:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+@media (min-width: 768px) {
+  .vcard-stats--3 .vcard-stat:last-child:nth-child(odd) { grid-column: auto; }
+}

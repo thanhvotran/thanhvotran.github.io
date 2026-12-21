@@ -7,11 +7,10 @@
 <span class="vcard-tag">Decision Analytics</span>
 </div>
 
-<div class="vcard-stats" role="list" aria-label="Key facts">
+<div class="vcard-stats vcard-stats--3" role="list" aria-label="Key facts">
 <div class="vcard-stat" role="listitem"><span class="vcard-stat-value">Ph.D.</span><span class="vcard-stat-label">Multimodal deep learning, completed 2024</span></div>
 <div class="vcard-stat" role="listitem"><span class="vcard-stat-value">5+ yrs</span><span class="vcard-stat-label">Data and AI experience</span></div>
-<div class="vcard-stat" role="listitem"><span class="vcard-stat-value">3 sectors</span><span class="vcard-stat-label">Higher education, government and private industry</span></div>
-<div class="vcard-stat" role="listitem"><span class="vcard-stat-value">Cross-team</span><span class="vcard-stat-label">Works across departments and disciplines</span></div>
+<div class="vcard-stat" role="listitem"><span class="vcard-stat-value">3 sectors</span><span class="vcard-stat-label">Across departments and disciplines in higher education, government and private industry</span></div>
 </div>
 </div>
 
