@@ -202,3 +202,60 @@
   overflow: visible !important;
   text-overflow: clip !important;
 }
+
+/* Shared card head, plain cards, links as buttons */
+.vcard-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin-bottom: 4px;
+}
+
+.vcard-card-head h3 { margin: 0; }
+
+.vcard-date {
+  color: var(--vegas-gold);
+  font-size: var(--fs-7);
+  font-weight: var(--fw-500);
+  white-space: nowrap;
+}
+
+.vcard-card--accent .vcard-meta { color: var(--light-gray-70); }
+
+.vcard-card--accent .vcard-tag,
+.vcard-card--plain .vcard-tag { color: var(--light-gray); }
+
+.vcard-card--plain {
+  background: var(--eerie-black-1);
+  border: 1px solid var(--jet);
+  height: 100%;
+  margin-bottom: 0;
+}
+
+.vcard-card--plain::before { display: none; }
+.vcard-card--plain h3 { margin-top: 0; }
+
+.markdown-body > .vcard-card--accent,
+.markdown-body > .vcard-card--plain { height: auto; margin-bottom: 14px; }
+
+.markdown-body > .vcard-grid + .vcard-card--plain { margin-top: 14px; }
+
+.vcard-grid .vcard-card--accent ul { margin-bottom: 0; }
+
+a.vcard-btn {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+a.vcard-btn--primary { color: var(--smoky-black); }
+
+.vcard-cta--top { margin: 4px 0 18px; }
+
+.vcard-links a { display: inline-block; min-height: 32px; line-height: 32px; }
+
+@media (min-width: 768px) {
+  .vcard-grid > .vcard-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
