@@ -9,7 +9,7 @@
 
 <p><strong>Thanh (Tom) Tran, Ph.D.</strong>: Senior Principal Data Analytics at the University of Queensland, advising faculty executives on student success and performance. 5+ years across higher education, government and product AI.</p>
 
-<p>Ph.D. in Computer Science (AI) on multimodal deep learning, completed with Queensland's Department of Transport and Main Roads.</p>
+<p>Ph.D. in Multimodal Deep Learning, University of Queensland, completed with Queensland's Department of Transport and Main Roads (TMR), 2024. Australian Government RTP Scholarship.</p>
 
 <div class="vcard-grid">
 <div class="vcard-card vcard-card--accent">
@@ -39,7 +39,7 @@
 </div>
 
 <div class="vcard-cta">
-<p class="vcard-cta-text">Working on an ML, GenAI or analytics problem? Let's talk.</p>
+<p class="vcard-cta-text">Working on a Machine Learning, Agentic AI or analytics problem? Let's talk.</p>
 <div class="vcard-cta-actions">
 <button type="button" class="vcard-btn vcard-btn--primary" data-goto="contact">Contact me</button>
 <button type="button" class="vcard-btn" data-goto="portfolio">View portfolio</button>
