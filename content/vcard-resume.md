@@ -23,7 +23,7 @@
 <p class="vcard-meta">Government of South Australia, Department for Infrastructure and Transport | Adelaide</p>
 <div class="vcard-tags"><span class="vcard-tag">LLM/RAG</span><span class="vcard-tag">Document AI</span><span class="vcard-tag">AWS</span></div>
 
-- Built a retrieval-augmented AI assistant (open-source LLMs, LangChain, LangGraph) for transport-insight requests and documents, reducing processing time and manual effort.
+- Built an agentic retrieval-augmented AI assistant for transport-insight requests and documents (open-source LLMs, LangChain, LangGraph; models choose the next step and tool), reducing processing time and manual effort.
 - Built AI-assisted extraction of survey and free-text reports into validated tables using schema checks, confidence scores and human review.
 - Defined AI-camera trial criteria with traffic operations staff, assessing counting reliability across time of day, peak periods and weather.
 </div>

@@ -10,18 +10,19 @@
 <div class="vcard-projects">
 <div class="vcard-card vcard-card--accent vcard-project" id="rag-transport-assistant" data-cat="genai">
 <p class="vcard-cat">Generative AI | Government transport analytics</p>
-<h3>Retrieval-Augmented Transport Assistant</h3>
-<div class="vcard-tags"><span class="vcard-tag">LLM/RAG</span><span class="vcard-tag">LangChain</span><span class="vcard-tag">LangGraph</span><span class="vcard-tag">Human Review</span></div>
-<div class="vcard-flow" role="img" aria-label="How the assistant works: a question and documents go in, relevant sources are retrieved, an LLM drafts an answer with source references, a person checks it, then the answer is used.">
-<div class="vcard-flow-step"><span class="vcard-flow-n">1</span><span>Question and documents</span></div>
-<div class="vcard-flow-step"><span class="vcard-flow-n">2</span><span>Retrieve relevant sources</span></div>
-<div class="vcard-flow-step"><span class="vcard-flow-n">3</span><span>LLM drafts answer with sources</span></div>
-<div class="vcard-flow-step vcard-flow-step--check"><span class="vcard-flow-n">4</span><span>Person checks sources</span></div>
-<div class="vcard-flow-step"><span class="vcard-flow-n">5</span><span>Answer used</span></div>
+<h3>Agentic RAG Transport Assistant</h3>
+<div class="vcard-tags"><span class="vcard-tag">Agentic AI</span><span class="vcard-tag">LLM/RAG</span><span class="vcard-tag">LangChain</span><span class="vcard-tag">LangGraph</span><span class="vcard-tag">Human Review</span></div>
+<div class="vcard-flow" role="img" aria-label="How the assistant works: a question comes in, models choose the next step and which source or tool to use, relevant sources are retrieved, an LLM drafts an answer with source references, a person checks it, then the answer is used.">
+<div class="vcard-flow-step"><span class="vcard-flow-n">1</span><span>Question comes in</span></div>
+<div class="vcard-flow-step vcard-flow-step--agent"><span class="vcard-flow-n">2</span><span>Models choose next step and tool</span></div>
+<div class="vcard-flow-step"><span class="vcard-flow-n">3</span><span>Retrieve relevant sources</span></div>
+<div class="vcard-flow-step"><span class="vcard-flow-n">4</span><span>LLM drafts answer with sources</span></div>
+<div class="vcard-flow-step vcard-flow-step--check"><span class="vcard-flow-n">5</span><span>Person checks sources</span></div>
+<div class="vcard-flow-step"><span class="vcard-flow-n">6</span><span>Answer used</span></div>
 </div>
 <div class="vcard-pao">
 <div class="vcard-pao-step"><span class="vcard-pao-k">Problem</span><p>Answering transport-insight requests and reviewing documents took staff time and manual effort.</p></div>
-<div class="vcard-pao-step"><span class="vcard-pao-k">Approach</span><p>A retrieval-augmented assistant built on open-source LLMs with LangChain and LangGraph, referencing its sources.</p></div>
+<div class="vcard-pao-step"><span class="vcard-pao-k">Approach</span><p>An agentic retrieval-augmented assistant on open-source LLMs with LangChain and LangGraph, where models choose the next step and which source or tool to use, and answers reference their sources.</p></div>
 <div class="vcard-pao-step vcard-pao-step--out"><span class="vcard-pao-k">Outcome</span><p>Reduced processing time and manual effort, with answers that can be checked against their sources.</p></div>
 </div>
 </div>

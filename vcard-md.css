@@ -423,3 +423,5 @@ a.vcard-btn--primary { color: var(--smoky-black); }
     transform: translateY(-50%);
   }
 }
+
+.vcard-flow-step--agent { border-style: dashed; border-color: var(--vegas-gold); }
