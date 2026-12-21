@@ -2,7 +2,7 @@
 
 <div class="vcard-tags" aria-label="Focus areas">
 <span class="vcard-tag">Applied ML</span>
-<span class="vcard-tag">LLM/RAG</span>
+<span class="vcard-tag">Agentic AI and RAG</span>
 <span class="vcard-tag">Computer Vision</span>
 <span class="vcard-tag">Decision Analytics</span>
 </div>
@@ -26,14 +26,14 @@
 </div>
 <div class="vcard-card vcard-card--accent">
 <h3>Recent Work</h3>
-<p>A retrieval-augmented AI assistant that reduced processing time and manual effort for transport-insight requests, plus AI-assisted document extraction with human review.</p>
+<p>An agentic retrieval-augmented AI assistant that reduced processing time and manual effort for transport-insight requests, plus AI-assisted document extraction with human review.</p>
 </div>
 </div>
 
 ## Key Strengths
 
 - **Applied ML and evaluation:** predictive and risk models, graph and multimodal deep learning, uncertainty, calibration and robustness testing.
-- **Generative AI with controls:** retrieval-augmented assistants with source referencing; document-AI extraction with validation and human review.
+- **Generative AI with controls:** agentic, retrieval-augmented assistants with source referencing; document-AI extraction with validation and human review.
 - **Data and analytics engineering:** layered (bronze-silver-gold) data architecture, Python/SQL pipelines on AWS, Power BI and Streamlit decision tools.
 - **Decision support:** turning executive questions into measurable analytics, and explaining findings, limitations and trade-offs to senior stakeholders.
 
