@@ -7,9 +7,16 @@
 <span class="vcard-tag">Decision Analytics</span>
 </div>
 
-<p><strong>Thanh (Tom) Tran, Ph.D.</strong>: Senior Principal Data Analytics at the University of Queensland, advising faculty executives on student success and performance. 5+ years across higher education, government and product AI.</p>
+<div class="vcard-stats" role="list" aria-label="Key facts">
+<div class="vcard-stat" role="listitem"><span class="vcard-stat-value">5+ yrs</span><span class="vcard-stat-label">Higher education, government and product AI</span></div>
+<div class="vcard-stat" role="listitem"><span class="vcard-stat-value">Ph.D.</span><span class="vcard-stat-label">Multimodal deep learning, completed 2024</span></div>
+<div class="vcard-stat" role="listitem"><span class="vcard-stat-value">2</span><span class="vcard-stat-label">First-author Q1 journal papers</span></div>
+<div class="vcard-stat" role="listitem"><span class="vcard-stat-value">6</span><span class="vcard-stat-label">Conference papers</span></div>
+</div>
 
-<p>Ph.D. in Multimodal Deep Learning, University of Queensland, with Queensland's Department of Transport and Main Roads (TMR). Completed 2024. Australian Government RTP Scholarship.</p>
+<p><strong>Thanh (Tom) Tran, Ph.D.</strong>: Senior Principal Data Analytics at the University of Queensland, advising faculty executives on student success and performance.</p>
+
+<p>Ph.D. at the University of Queensland with Queensland's Department of Transport and Main Roads (TMR), on an Australian Government RTP Scholarship.</p>
 
 <div class="vcard-grid">
 <div class="vcard-card vcard-card--accent">

@@ -174,3 +174,17 @@ document.addEventListener("click", function (event) {
     if (link.innerHTML.toLowerCase() === target) { link.click(); break; }
   }
 });
+
+
+// portfolio project filters (content is loaded later, so delegate)
+document.addEventListener("click", function (event) {
+  const btn = event.target.closest("[data-filter]");
+  if (!btn || !btn.classList.contains("vcard-filter")) return;
+  const value = btn.dataset.filter;
+  document.querySelectorAll(".vcard-filter").forEach(function (b) {
+    b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+  });
+  document.querySelectorAll(".vcard-project").forEach(function (card) {
+    card.hidden = value !== "all" && card.dataset.cat !== value;
+  });
+});
